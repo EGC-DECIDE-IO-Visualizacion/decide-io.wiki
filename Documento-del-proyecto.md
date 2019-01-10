@@ -135,12 +135,109 @@ Si no se ha producido ningún error, podremos acceder a la plataforma a través 
 ![Administración de la plataforma](https://i.imgur.com/uuaA4zf.jpg)
 
 # Gestión de incidencias
+La gestión de incidencias, tanto las de procedencia interna como las de procedencia externa, está definido en el documento [guía_incidencias.md](https://github.com/EGC-DECIDE-IO-Visualizacion/decide-io/blob/master/gu%C3%ADa_incidencias.md). Los coordinadores decidimos colocar un documento en la raíz del repositorio que sirviese de guía para todo aquel que quisiese crear o gestionar una incidencia.
+
+Tal y como se detalla en el documento citado, existen 2 plantillas que pueden ser de utilidad a la hora de crear nuevas incidencias. Estas plantillas son [bug_report.md](https://github.com/EGC-DECIDE-IO-Visualizacion/decide-io/blob/master/.github/ISSUE_TEMPLATE/bug_report.md) y [feature_request.md](https://github.com/EGC-DECIDE-IO-Visualizacion/decide-io/blob/master/.github/ISSUE_TEMPLATE/feature_request.md).
+
+A continuación, vamos a poner 2 ejemplos de gestión de incidencias, una interna y otra externa.
+
+* **Incidencia interna** [#4](https://github.com/EGC-DECIDE-IO-Visualizacion/decide-io/issues/4)
+
+   Para comenzar, vemos que la definición de la incidencia sigue la plantilla de nueva petición.
+   ![enunciado issue](https://i.imgur.com/8S7FpIW.png)
+
+   Fijémonos ahora en las etiquetas usadas:
+
+   ![Etiquetas](https://i.imgur.com/YUTEwIp.png)
+
+   Como podemos ver, la prioridad de la issue es alta, pues es una de las cinco tareas fundamentales del proyecto. Además, vemos que es una issue de mejora, es decir, vamos a añadir una nueva funcionalidad al sistema. El rol encargado de realizar la tarea es el desarrollador y ya se encuentra en proceso de resolución.
+
+   ![cambios de estado](https://i.imgur.com/ROTtlAi.png)
+
+   Tal y como hemos visto con la etiqueta `En proceso`, la tarea es asignada a su responsable y es movida a la columna `In progess` del tablero de tareas, de tal modo que ya hemos indicado correctamente el estado de la issue.
+
+   Unos días después se realizó un commit relacionado con la issue.
+
+   ![commit1](https://i.imgur.com/pitpZMn.png)
+
+   Puesto que el commit incluía cambios que añadían funcionalidades nuevas al sistema, el nombre del commit comienza con `FEAT`. De este modo identificamos rápidamente el motivo del commit.
+   Como se puede apreciar, el commit no pasó los test de integración continua de Travis (cruz roja en el lado derecho de la imagen), por lo que se necesitó posteriores commit para enmendar dicho error.
+
+   ![commit2](https://i.imgur.com/H5QfhOZ.png)
+
+   Un segundo commit soluciona el error anterior, y para identificar dicha intencionalidad, el nombre del commit comienza con `FIX`. Esta vez si pasamos los test de Travis (tick verde en el lado derecho de la imagen).
+
+   Puesto que ya hemos finalizado la parte de desarrollo, pasamos la incidencia a la columna `Ready to test` del tablero de tareas. Además, comentamos que no ha sido posible realizar test de travis adicionales, ya que los cambios únicamente afectan a código HTML y CSS. cambiamos la etiqueta `En proceso` por `Pendiente de prueba` y `Desarrollador` por `Tester` y asignamos a otro miembro del equipo la tarea de testear el código (En este caso, Jesús Pérez Carmona).
+
+   ![Ready to test](https://i.imgur.com/wVx5avf.png)
+
+   Una vez Jesús ha realizado las pruebas oportunas, realiza un comentario donde se indica que todo ha salido bien. Además, cambia la etiqueta `Pendiente de prueba` por `cerrada`, se cierra la issue y de forma automática, se cambia a la columna `Done` del tablero de tareas.
+
+   ![Cierre](https://i.imgur.com/PVlkUC0.png)
+
+* **Incidencia externa** [#3](https://github.com/EGC-DECIDE-IO-Visualizacion/decide-io/issues/3)
+   En este caso, la incidencia fue creada por un miembro externo, perteneciente al equipo de almacenamiento de Decide-Ío. El usuario también hace uso de la plantilla de nueva petición. El usuario nos solicita la implementación de una nueva funcionalidad capaz de mostrar datos estadísticos de la votación a través de una nueva API que nos facilitan.
+
+   Para agilizar el proceso de creación de issue de miembros externos al equipo, no se le pide que añada etiquetas, sino que es el Coordinador del equipo el encargado de hacerlo. De este modo, Javier Villalba Ramírez añade las etiquetas `Nueva`, `Mejora`, `Media`, `Desarrollador`, así se indica que es una tarea nueva, sin asignar, de prioridad media, cuyo rol necesario para su realización es un desarrollador y cuyo objetivo es una mejora del sistema actual.
+
+   ![Etiquetas](https://i.imgur.com/XcRVEiM.png)
+
+   A continuación, el coordinador asigna la issue a Ángel Fernández y al usuario que creó la issue (para que le lleguen las notificaciones cuando se produzcan avances). Se cambia el estado de la issue de `Nueva` a `Asignada` y se añade al tablero de tareas.
+
+   ![Asignación](https://i.imgur.com/rKzKKnm.png)
+
+   Además, se añade a un tercer miembro, pues tiene una tarea relacionada y podría ayudar en caso de necesidad.
+
+   ![Asignación2](https://i.imgur.com/ibUoKAZ.png)
+
+   Más tarde, Ángel comienza el desarrollo de la tarea. Para ello, cambia la etiqueta `Asignada` a `En proceso` y cambia la issue a la columna `In progress` del tablero de tareas.
+
+   ![In progress](https://i.imgur.com/644Lm11.png)
+
+   A partir de ese punto, Ángel y el usuario de Almacenamiento de contacto intercambian mensajes referentes a dudas acerca de la implementación.
+
+   ![Duda1](https://i.imgur.com/h6Se61t.png)
+
+   Por último, Ángel realiza un commit junto a un comentario donde da por finalizado su parte del desarrollo y queda a la espera de la integración con almacenamiento para poder dar por finalizada la issue.
+
+   ![Fin desarrollo](https://i.imgur.com/BvUzMvu.png)
+
 # Gestión de depuración
-## Gestión del código fuente
-## Gestión de la construcción e integración continua
-## Gestión de liberaciones, despliegue y entregas
-## Mapa de herramientas
-## Ejercicio de propuesta de cambio
+Como ejemplo de la gestión de un bug y su posterior depuración, vamos a analizar la incidencia [#1](https://github.com/EGC-DECIDE-IO-Visualizacion/decide-io/issues/1).
+
+Esta incidencia sigue la plantilla de reportes de bugs. En el enunciado se expone que se produce una excepción en Travis durante la fase `before script`.
+
+![Enunciado](https://i.imgur.com/qd9HQf2.png)
+
+Además, se añaden las etiquetas oportunas. Se considera que la incidencia tiene una prioridad media, que está relacionada con un mal comportamiento pero que no afecta al funcionamiento en local de la plataforma, que el rol más idóneo para resolver la issue es un tester y se le asigna a Javier Villalba.
+
+![Etiquetas](https://i.imgur.com/G3a9AY0.png)
+
+Posteriormente se comienza su resolución, por lo que se cambia de estado (Cuando se realizó esta issue se utilizaba Trello como gestor de tareas, por lo que no aparecerá ninguna referencia al tablero hasta el final de la issue).
+
+![En proceso](https://i.imgur.com/PEx7hPc.png)
+
+Javier comenta el causante del problema y realiza un commit solucionando el bug.
+
+![Commit](https://i.imgur.com/pcBs5Pn.png)
+
+Puesto que la verificación de la issue es muy simple, Javier se autoasigna a sí mismo la tarea de testeo.
+
+
+![Pruebas](https://i.imgur.com/9eTX7fN.png)
+
+Por último, se cierra la issue.
+
+![Cierre](https://i.imgur.com/aehR5ch.png)
+
+# Gestión del código fuente
+
+
+
+# Gestión de la construcción e integración continua
+# Gestión de liberaciones, despliegue y entregas
+# Mapa de herramientas
+# Ejercicio de propuesta de cambio
 # Conclusiones y trabajo futuro
 
 
