@@ -33,8 +33,41 @@ Nuestro equipo ha incrementado las funcionalidades de las que dispone el sistema
 En el siguiente apartado se detallará como hemos hecho el reparto de estas tareas.
 
 # Planificación del proyecto
+Nuestro equipo, tal y como adelantamos en apartados anteriores, está formado por 5 miembros. Cada miembro se ha hecho responsable de una de las tareas citadas con anterioridad:
+* **Carlos Guerra Lora**  -  Pintado de gráficas y estudio de datos
+* **Jesús Pérez Carmona**  -  Implementar los diferentes tipos de votaciones
+* **Francisco Javier Toro Ferreira**  -  Hacer la interfaz responsive
+* **Ángel Fernández Sánchez**  -  Mostrar resultados en tiempo real
+* **Javier Villalba Ramírez**  -  Definir una nueva interfaz usable mediante CSS
+
+Además de esta lista, hay miembros que han realizado otras tareas importantes para el sistema y el equipo:
+* **Carlos Guerra Lora**:
+ > * Verificación de tareas de otros miembros del equipo
+* **Jesús Pérez Carmona**:
+> * Verificación de tareas de otros miembros del equipo
+* **Francisco Javier Toro Ferreira**:
+> * Verificación de tareas de otros miembros del equipo
+* **Ángel Fernández Sánchez**:
+ > * Integración con sistema de almacenamiento para mostrar datos adicionales sobre votación
+ > * Verificación de tareas de otros miembros del equipo
+* **Javier Villalba Ramírez**:
+> * Coordinador del equipo: Gestión de equipo, tarea y documentación.
+> * Coordinación con el resto de sistemas de la plataforma y encargado de la integración con el resto de sistemas.
+> * Integración del sistema con travis
+> * Integración del sistema con Heroku
+> * Verificación de tareas de otros miembros del equipo
+
+A grandes rasgos, el sistema de trabajo empleado ha sido que cada miembro del equipo se encargue del desarrollo de la tarea de la que es responsable, y en caso de necesitar ayuda (ya sea por falta de tiempo o por dificultades en el desarrollo), solicitarla al coordinador para que éste le asigne a algún otro miembro y recibir de este modo la ayuda necesaria.
+
+La gestión de tareas se ha realizado a través de Github, haciendo uso de issues y proyectos. Se ha usado un tablero donde las issues pasan por 4 estados distintos: To do (tareas aún no comenzadas), In progress (tareas comenzadas), Ready to test (tarea finalizada pero pendiente de ser testeada) y Done (tarea finalizada y cerrada). Pulse [aquí](https://github.com/EGC-DECIDE-IO-Visualizacion/decide-io/projects/1) para ver el tablero.
+
+Han sido 3 las iteraciones empleadas para el desarrollo de proyecto, las cuales coinciden con los Milestones de la asignatura.
+* **M1** (27/11/2018): Establecimiento de entorno de desarrollo, definición de procedimientos para gestión de código, tareas e incidencias, definición de tareas y pequeño incremento funcional.
+* **M2** (17/12/2018): Mejoras en la gestión de incidencias, código y tareas, integración con Travis, finalización de al menos una funcionalidad y establecimiento de las integraciones con el resto de sistemas.
+* **M3** (14/01/2019): Integración con Heroku, finalización de todas las tareas definidas y finalización de toda la documentación.
 
 # Entorno de desarrollo
+
 # Gestión de incidencias
 # Gestión de depuración
 ## Gestión del código fuente
