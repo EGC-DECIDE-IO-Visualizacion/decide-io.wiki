@@ -67,6 +67,72 @@ Han sido 3 las iteraciones empleadas para el desarrollo de proyecto, las cuales 
 * **M3** (14/01/2019): Integración con Heroku, finalización de todas las tareas definidas y finalización de toda la documentación.
 
 # Entorno de desarrollo
+El conjunto de herramientas usadas para el desarrollo ha sido:
+* **Visual Studio Code** v1.30
+* **pgAdmin3** v1.22.2 (para Ubuntu 18.04)
+* **pgAdmin4** v3.5 (para Windows 10)
+
+Las versiones de **python** y **postgres** son v3.6 y v10.6 respectivamente.
+
+Para montar el sistema, lo primero que tenemos que hacer es un _clone_ del repositorio. Aunque los comandos git pueden realizarse desde Visual Studio Code (Code de ahora en adelante), vamos a detallar los comandos a utilizar desde línea de comandos. Para hacer la copia del proyecto, nos dirigimos al repositorio, copiamos la URL y, dentro del directorio donde queremos almacenar el código, ejecutamos el siguiente comando.
+
+`git clone https://github.com/EGC-DECIDE-IO-Visualizacion/decide-io.git`
+
+Una vez tenemos el código descargado, debemos instalar las dependencias del proyecto. Para ello nos movemos a la carpeta _/decide-io_ e instalamos mediante el comando _pip3_ el fichero _requirements.txt_.
+
+`cd decide-io`
+
+`pip3 install -r requirements.txt`
+
+> Nota: Si no tiene instalado python v3.6 en su equipo, es necesario que se lo descargue antes de ejecutar el comando pip3. Además, según el sistema operativo que utilice, puede que tenga que añadir pip3 a las variables globales del sistema. 
+
+> Nota 2: Es posible que durante la instalación de dependencias se produzca un error. Este error es provocado por la instalación de dependencias de postgres. Para solucionarlo, descargue e instale de forma manual la versión 10.6 de postgresql.
+
+Una vez hemos conseguido instalar todas las dependencias, accedemos a la terminal de postgres para crear la base de datos.
+
+`sudo su - postgres`
+
+Una vez dentro, creamos el usuario y contraseña de la base de datos.
+
+`psql -c "create user postgres with password 'postgres'"`
+
+y por último, creamos la base de datos.
+
+`psql -c "create database postgres owner postgres"`
+
+Cuando hayamos creado el usuario y la base de datos, nos salimos del terminal de postgres con `exit`.
+
+Ya tenemos creada la base de datos, pero la tenemos vacía. Antes de continuar, es necesario actualizar un par de ficheros para poder desplegarlo en local. Estos cambios son necesarios debido a que la plataforma está configurada para que se integre automáticamente con Travis y Heroku.
+
+1. **Creación del fichero local_settings.py**
+
+   Modificamos el nombre del fichero `local_settings.example.py` por `local_setting.py`. Lo abrimos y añadimos en `DATABASES > default` la siguiente línea: 
+   > 'PASSWORD': 'postgres',
+
+2. **Modificación del fichero settings.py**
+
+   Dentro de decide, accedemos al directorio decide. Ahí veremos un fichero llamado `settings.py`, lo abrimos y realizamos los siguientes cambios:
+   1. Eliminamos la línea `import django_heroku`
+   2. Cambiamos la línea `BASEURL = 'https://decideiovisualizer.herokuapp.com'` por `BASEURL ='http://localhost:8080'`
+   3. Eliminamos la línea `django_heroku.settings(locals())`
+
+Una vez realizados los cambios, continuamos con la creación de las tablas y la inserción de datos iniciales. Debemos ejecutar los siguientes comandos:
+
+`cd decide`
+
+`python3 manage.py migrate`
+
+Por último, para poder acceder a la administración de la plataforma, debemos crear un superusuario.
+
+`python3 manage.py createsuperuser`
+
+Se nos solicitará una serie de datos. Como username podemos poner _visualizer_ y como contraseña _visualizer12345_, por ejemplo (no es necesario insertar el email). Por último, arrancamos el servidor:
+
+`python3 manage.py runserver`
+
+Si no se ha producido ningún error, podremos acceder a la plataforma a través de la URL: `localhost:8000/admin`. Una vez dentro, insertamos las credenciales creados anteriormente y ya tendremos acceso a la administración de la plataforma.
+
+![Administración de la plataforma](https://i.imgur.com/uuaA4zf.jpg)
 
 # Gestión de incidencias
 # Gestión de depuración
