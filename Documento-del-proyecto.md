@@ -361,6 +361,31 @@ A modo de resumen, las herramientas se comunican entre ellas de la siguiente for
 
 # Ejercicio de propuesta de cambio
 
+Para mostrar el funcionamiento de todos los componentes en su conjunto, vamos a poner un ejemplo de lo que se tendría que hacer, paso a paso, para una petición de cambio concreta.
+
+Imaginemos que el módulo de censo nos habilita una API a través de la cual podemos saber los nombres de las personas registradas en el censo de una votación y nos quieren pedir que mostremos la lista de personas que aún no han votado.
+
+Lo primero que tiene que hacer el módulo de censo es dirigirse a nuestro repositorio GitHub y leer el documento guía_incidencias.md, donde se explica cómo crear una issue nueva. Una vez ha creado la issue en nuestro repositorio, el coordinador del equipo, Javier Villalba, verá la incidencia recién creada, le pondrá etiquetas y le asignará la issue a un miembro del equipo. Las etiquetas a utilizar, puesto que es una petición nueva de mejora de importancia media, serían: `Nueva`, `Mejora`, `Media` y `Desarrollador`. De forma automática, la issue se habrá colocado en la columna `To do` del tablero del proyecto. 
+
+Por último, tras evaluar la carga de trabajo de cada miembro del equipo, le asignará la tarea tanto al coordinador del grupo de censo (para que esté atento a las notificaciones) como al miembro del equipo que se va a responsabilizar de la tarea, en este caso, Carlos. Acto seguido cambiará la etiqueta `Nueva` por `Asignada`.
+
+Una vez se ha creado y asignado correctamente la issue, Carlos podría comenzar a realizar la tarea, para ello, primero debería crear una nueva rama de desarrollo, por ejemplo, F08. A continuación, cambiará la etiqueta `Asignada` por `En proceso`, colocará la issue en la columna `In progress` del tablero y comenzará su desarrollo en local.
+
+A lo largo del desarrollo, a Carlos le podrían surgir dudas. Para resolverlas, Carlos se debería dirigir a la issue y comentar su duda. Cuando el coordinador del grupo de censo viese el comentario, este le contestará en la misma issue, de tal modo que se iría intercambiando mensajes a través del mismo canal.
+
+Carlos podría ir haciendo commits cada pocos días en su repositorio local, siempre y cuando los cambios no dejen el sistema en un estado inestable. Puesto que Carlos tendría configurado su Git local con la plantilla de commits disponible en la raíz del repositorio, cada vez que Carlos hiciese un commit, seguiría dicha plantilla, referenciando la issue dentro de los comentarios. Cuando lo crea oportuno, Carlos podría hacer un push, para sincronizar sus commits (recordemos, commits que dejan el sistema estable). 
+
+Tras cada commit subido al repositorio remoto, Travis lanzará la construcción y las pruebas oportunas de la rama de desarrollo del proyecto. Puesto que los cambios no se estarían produciendo en la rama Master, Heroku no realizará ningún despliegue.
+
+Una vez que Carlos haya considerado que ha finalizado la implementación del código junto a sus correspondientes test para Travis, éste podría subir los cambios al repositorio remoto, cambiar la etiqueta `En proceso` por `Pendiente de prueba`, colocará la issue en la columna `ready to Test` del tablero y le notificará al coordinador del equipo que la tarea está pendiente de prueba.
+
+El coordinador, Javier Villalba, volverá a evaluar la carga de trabajo de cada miembro del equipo y asignará a uno para que realice las pruebas, en este caso, Jesús. Acto seguido, Javier cambiará la etiqueta `Desarrollador` por `Tester`, ya que éste será el rol de Jesús.
+
+Una vez Jesús haya finalizado las pruebas (y suponiendo que todo ha ido bien), éste comentará en la issue que las pruebas han sido realizadas satisfactoriamente, cambiará la etiqueta `Pendiente de prueba` por `Cerrada` y cerrará la issue. Automáticamente, la issue pasará a la columna `Done` del tablero.
+
+Para finalizar, Carlos deberá crearse una pequeña issue para cerrar la rama F08. Repitiendo el proceso descrito anteriormente acerca de la creación de issues, Carlos se asignará a si misma dicha tarea con el rol de `Integrador`. Tras llevar a cabo la integración de la rama F08 con la rama Master, éste se lo comunicará al coordinador para que asigne a otro miembro a que verifique que todo funciona correctamente (mismo proceso que antes). Se cerrará la issue y el proceso para el equipo habrá terminado.
+
+Cuando se produjese la integración con la rama Master, a parte de las tareas de comprobación de Travis (y tras realizarlas satisfactoriamente), Heroku comenzaría a ejecutarse automáticamente y desplegaría una nueva versión del proyecto en la misma URL en la que estaba antes la otra versión.
 
 # Conclusiones y trabajo futuro
 
