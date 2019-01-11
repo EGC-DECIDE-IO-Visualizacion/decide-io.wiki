@@ -389,5 +389,17 @@ Cuando se produjese la integración con la rama Master, a parte de las tareas de
 
 # Conclusiones y trabajo futuro
 
+A modo de conclusión, como equipo de desarrollo, creemos que el proyecto está bien estructurado en el aspecto arquitectónico, sin embargo, la coordinación entre módulos puede llegar a ser muy caótica, sobre todo si se plantea una integración de todos los Fork de uno de los grupos (como es nuestro caso, grupo Decide-Ío) y alguno de los equipos abandona la asignatura o deja tareas sin realizar, puesto que la integración de ciertas partes no se podrá llevar a cabo.
+Además, el retraso de otros módulos pueden afectar al resto de módulos, dando un resultado general no demasiado bueno.
+
+Por otro lado, de forma interna, hemos aprendido a gestionar sistemas de forma automática, sobre todo la automatización de pruebas y despliegue. También hemos aprendido mucho sobre la gestión del código y sobre el abanico de posibilidades que GitHub nos ofrece, no solo como desarrolladores, sino también en la gestión de equipo y la sincronización con otros sistemas.
+
+Por último, se nos ocurren una serie de items que pueden ser mejorables en futuros cursos, a parte de los elementos que hemos decidido no implementar de la [lista de propuestas](https://github.com/EGCETSII/decide/blob/master/doc/issues.md). Proponemos:
+* Permitir la descarga de informes del resultado de las votaciones.
+* Poder compartir con redes sociales el resultado de una votación cerrada.
+* Dar la posibilidad de mostrar una lista de todos los votantes.
+* Habilitar la posibilidad de poner tiempo límite a la votación, y que este tiempo se mostrase en el módulo de visualización.
+* Hacer el módulo de visualización visible en la administración del sistema.
+* Generar la URL de la visualización de la encuesta tras su creación para poder copiarla y compartirla.
 
 
