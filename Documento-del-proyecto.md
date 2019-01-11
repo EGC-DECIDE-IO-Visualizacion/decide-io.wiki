@@ -232,7 +232,37 @@ Por último, se cierra la issue.
 
 # Gestión del código fuente
 
+La gestión de código está definida en el documento [proceso_de_gestion_de_codigo.pdf](https://github.com/EGC-DECIDE-IO-Visualizacion/decide-io/blob/master/doc/proceso_de_gestion_de_codigo.pdf). En este documento se detalla cómo usar correctamente Git, así como el proceso de realizar commits. En este documento también se hace referencia a una [plantilla](https://github.com/EGC-DECIDE-IO-Visualizacion/decide-io/blob/master/.commit-template.txt) personalizada para hacer commits, donde se especifica el formato a seguir y el contenido de los mensajes al realizar una subida de código.
 
+A continuación, vamos a ver un par de ejemplos. Veremos un ejemplo de commit y otro de cómo se gestionan las ramas dentro de nuestro repositorio.
+
+* **Commit** [#57cf3893f4bde4c67dcff77873709fda777940e0](https://github.com/EGC-DECIDE-IO-Visualizacion/decide-io/commit/57cf3893f4bde4c67dcff77873709fda777940e0)
+
+   ![enunciado commit](https://i.imgur.com/CYK5CUw.png)
+
+   Siguiendo el esquema de la plantilla de commits, comenzamos la subida definiendo el tipo de commit y un breve resumen, en este caso en concreto `FEAT. Integración con Heroku`. El tipo "FEAT" se utiliza cuando estamos añadiendo nuevas características al sistema (aunque no sean características completas).
+
+   Continuamos haciendo una descripción de los cambios realizados, en este caso comentamos los ficheros que han sido modificados y la razón por la que se realizan dichos cambios.
+
+   Por último, añadimos una referencia a la issue con la que está relacionada dicho commit, en este caso la issue [#11](https://github.com/EGC-DECIDE-IO-Visualizacion/decide-io/issues/11). De este modo, en la propia incidencia aparecerá la referencia al commit realizado, consiguiendo así relacionar ambos elementos.
+
+   ![Referencia a incidencia](https://i.imgur.com/AoOSMkd.png)
+
+* **Gestión de ramas**. [F02](https://github.com/EGC-DECIDE-IO-Visualizacion/decide-io/tree/F02)
+
+   Tal y como está definido en el documento de gestión de código, nuestro equipo de desarrollo Decide-Ío-Visualización tiene su propio Fork, del cual nacen ramas de desarrollo por cada funcionalidad a añadir. La nomenclatura a seguir es Fnn (donde "nn" es un número), por ejemplo, la rama F02 es la rama de desarrollo para la funcionalidad "mejora de la interfaz mediante CSS". Cada miembro del equipo de trabajo es el responsable de crear, mantener y integrar sus propias ramas.
+
+   Si nos dirigimos a los commit realizados en esta rama, vemos que únicamente Javier Villalba ha realizado cambios en ella (aunque cualquier otro miembro del equipo podría haber realizado commits en ella), ya que éste es el encargado de gestionar su rama.
+
+   ![Commits F02](https://i.imgur.com/KtsSB1T.png)
+
+   Una vez se ha finalizado el desarrollo de la funcionalidad, se integran los cambios con la rama Master.
+
+   ![Integración con master](https://i.imgur.com/LbTEadf.png)
+
+   Y, por último, tras comprobar que la integración se ha realizado correctamente, se cierra dicha rama.
+
+   ![Cierre de rama](https://i.imgur.com/PZXcHju.png)
 
 # Gestión de la construcción e integración continua
 # Gestión de liberaciones, despliegue y entregas
