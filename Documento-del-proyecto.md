@@ -284,6 +284,25 @@ Además, en el propio commit de Github aparece un tick verde notificando que se 
 ![Tick verde](https://i.imgur.com/sHYoeUk.png)
 
 # Gestión de liberaciones, despliegue y entregas
+
+* **Licencia**
+
+   El proyecto tiene la licencia software GNU [Affero General Public License v3.0](https://github.com/EGC-DECIDE-IO-Visualizacion/decide-io/blob/master/LICENSE), una licencia Copyleft que permite el uso, distribución y acceso y modificación del código. La condición de esta licencia es que, en caso de realizar modificaciones en el código, dicha distribución debe tener la misma licencia que el proyecto padre, es decir una licencia Affero GPLv3.0. Puesto que el proyecto padre de Decide-Ío-Visualización pertenece a [Wadobo](https://github.com/wadobo/decide/blob/master/LICENSE), y puesto que dicho proyecto tiene la licencia Affero GPLv3.0, este proyecto también debe tenerla.
+
+* **Proceso de liberación y despliegue**
+
+   El proyecto está integrado con Heroku, de tal modo que cada vez que se realiza un commit en la rama Master del repositorio, se publica una nueva versión del sistema. Para dotar de cierta estabilidad y seguridad, la publicación de la nueva versión en Heroku únicamente se realiza si previamente el código ha pasado las pruebas de integración continua de Travis. Para explicar el proceso, vamos a poner un ejemplo: Un miembro del equipo de desarrollo termina la implementación de una funcionalidad, y tras realizar una serie de pruebas, decide integrar su rama con la rama Master. Tras realizar la integración, Travis detecta que se ha realizado un commit y comienza a ejecutar sus pruebas. Si Travis da el visto bueno, se lo comunica a Github, quien a su vez llama a Heroku para comenzar la publicación de una nueva versión estable del código.
+
+   ![Aplicación Heroku](https://i.imgur.com/vROZBex.png)
+
+   Para llevar a cabo esta tarea, en la configuración de Heroku debemos [permitir el despliegue automático](https://devcenter.heroku.com/articles/github-integration) del proyecto una vez se ha terminado las pruebas de sistema de integración continua (en este caso, de Travis CI). Además, debemos configurar los ficheros [requirements.txt](https://github.com/EGC-DECIDE-IO-Visualizacion/decide-io/blob/master/requirements.txt) y [settings.py](https://github.com/EGC-DECIDE-IO-Visualizacion/decide-io/blob/master/decide/decide/settings.py), además de añadir un nuevo fichero [procfile](https://github.com/EGC-DECIDE-IO-Visualizacion/decide-io/blob/master/Procfile) en la raíz del proyecto.
+
+   ![Configuración Heroku](https://i.imgur.com/5mjhQ3w.png)
+
+   Aunque Heroku permite el despliegue automático de cualquier rama, debido a nuestro sistema de gestión de código, hemos preferido dejar la rama por defecto (Master) como rama a desplegar, ya que es en dicha rama donde se encuentra la versión estable más actualizada del proyecto.
+
+   Click [aquí](https://decideiovisualizer.herokuapp.com/admin/) para acceder al sistema desplegado en Heroku. (credenciales para realizar pruebas: **admin**:**admin123456789**)
+
 # Mapa de herramientas
 # Ejercicio de propuesta de cambio
 # Conclusiones y trabajo futuro
