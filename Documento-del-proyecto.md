@@ -304,7 +304,64 @@ Además, en el propio commit de Github aparece un tick verde notificando que se 
    Click [aquí](https://decideiovisualizer.herokuapp.com/admin/) para acceder al sistema desplegado en Heroku. (credenciales para realizar pruebas: **admin**:**admin123456789**)
 
 # Mapa de herramientas
+
+Para mostrar las herramientas usadas para la gestión de la configuración y como se conectan entre ellas, vamos a realizar antes un listado de las herramientas utilizadas, sin incluir las herramientas usadas para el desarrollo.
+
+* Gestión de equipos: GitHub, Whatsapp y Telegram
+* Gestión de incidencias: GitHub
+* Gestión del código fuente: GitHub
+* Gestión de la construcción e integración continua: Travis CI
+* Gestión del despliegue: Heroku
+
+A continuación, vamos a analizar una por una las herramientas usadas y como se han conectado con el resto de ellas.
+
+* **Gestión de equipos**
+
+   Para la gestión de tareas usamos los tableros de GitHub. Estos tableros nos permiten crear columna de estados para las tareas. De este modo, tenemos 4 posibles estados: To do, In progress, Ready to test y Done.
+
+   ![Tablero](https://i.imgur.com/H1bzaQ5.png)
+
+   Una issue corresponde a una tarea, y cada una de ellas es etiquetada y asignada a algún miembro del equipo, de tal modo que es responsabilidad de la persona asignada el mantener la tarea actualizada. A su vez, cada tarea se puede relacionar con commits (gestión del código) e incidencias (gestión de incidencias).
+
+   Por otro lado, como canales de comunicación internos, usamos Whatsapp, y el coordinador se comunica con el resto de coordinadores a través de grupos de Telegram.
+
+* **Gestión de incidencias**
+
+   Para gestionar las incidencias, tal y como se explica detalladamente en el apartado de gestión de incidencias, utilizamos GitHub, en concreto, las issues de GitHub, que nos permiten enlazar personas con tareas (gestión de equipos) y commits (gestión del código).
+
+   ![Issues](https://i.imgur.com/Gewpcf2.png)
+
+* **Gestión del código fuente**
+
+   La gestión del código también la realizamos a través de GitHub. Mediante los repositorios que ofrece GitHub, podemos llevar un control de los commits que se hacen, crear y gestionar ramas de desarrollo y aislar el desarrollo de funcionalidades.
+
+   A través de los comentarios en los commits, podemos relacionar código con issues. Además, gracias a la integración de GitHub con Travis CI y Heroku, podemos automatizar las pruebas y construcción de integración continua y el despliegue.
+
+   ![Travis](https://i.imgur.com/qeEmSL7.png)
+
+   ![Heroku](https://i.imgur.com/yiN1fac.png)
+
+* **Gestión de la construcción e integración continua**
+
+   Para la gestión de la integración continua usamos Travis CI. Para conectar Travis con GitHub únicamente hay que decirle a Travis el repositorio que debe gestionar y, desde GitHub, dar permisos a Travis para que acceda al código. Una vez conectados ambos sistemas, la construcción y las pruebas se realizan de forma automática tras cada commit realizado.
+
+   ![Travis](https://i.imgur.com/6uWVGzV.png)
+
+* **Gestión del despliegue**
+
+   El despliegue se gestiona a través de Heroku. La configuración en Heroku permite conectarse directamente con un repositorio de GitHub, y, tras dar permisos a Heroku desde GitHub para que pueda acceder al código, éste realiza los despliegues de forma automática tras cada commit que haya pasado las pruebas de integración continua.
+
+   ![Heroku](https://i.imgur.com/iIDlgDN.png)
+
+   GitHub es el encargado de orquestar la coordinación entre Travis y Heroku.
+
+A modo de resumen, las herramientas se comunican entre ellas de la siguiente forma:
+
+![Esquema](https://i.imgur.com/Iv0MSHR.png)
+
 # Ejercicio de propuesta de cambio
+
+
 # Conclusiones y trabajo futuro
 
 
