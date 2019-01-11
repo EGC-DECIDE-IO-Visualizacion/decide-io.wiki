@@ -265,6 +265,24 @@ A continuación, vamos a ver un par de ejemplos. Veremos un ejemplo de commit y 
    ![Cierre de rama](https://i.imgur.com/PZXcHju.png)
 
 # Gestión de la construcción e integración continua
+
+Para la construcción del proyecto y para dar soporte a la integración continua, hacemos uso de [Travis CI](https://travis-ci.org/).
+
+El repositorio está configurado para poder interactuar con Travis CI (fichero [.travis.yml](https://github.com/EGC-DECIDE-IO-Visualizacion/decide-io/blob/master/.travis.yml)).
+Cuando alguien realiza un commit en el repositorio, Travis comienza un nuevo build de forma automática. En caso de producirse un error durante la construcción del proyecto o los test, se notificará a los miembros del equipo afectados. Si accedemos a la web de Travis, vemos como, desde su integración con el proyecto, se han realizado los procesos de testeo y construcción.
+
+![Travis](https://i.imgur.com/VAZxbrO.png)
+
+![Travis 2](https://i.imgur.com/1OfW89v.png)
+
+Si, por ejemplo, entramos en el último build de la rama Master, vemos que el commit relacionado con la integración de la rama F02 con la Master ha pasado las pruebas.
+
+![Travis F02](https://i.imgur.com/3tljYrY.png)
+
+Además, en el propio commit de Github aparece un tick verde notificando que se han pasado las pruebas de Travis.
+
+![Tick verde](https://i.imgur.com/sHYoeUk.png)
+
 # Gestión de liberaciones, despliegue y entregas
 # Mapa de herramientas
 # Ejercicio de propuesta de cambio
