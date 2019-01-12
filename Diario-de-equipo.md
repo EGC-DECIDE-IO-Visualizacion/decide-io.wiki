@@ -35,7 +35,7 @@ En este documento se van a registrar todos aquellos acontecimientos importantes 
 
 * **20/11/2018**
 
-   Por unanimidad, se decide a través del grupo de whatsapp del equipo usar **Trello **como herramienta de gestión de tareas.
+   Por unanimidad, se decide a través del grupo de whatsapp del equipo usar **Trello** como herramienta de gestión de tareas.
 
 * **20/11/2018**
 
@@ -47,19 +47,19 @@ En este documento se van a registrar todos aquellos acontecimientos importantes 
 
 * **21/11/2018**
 
-   Se crea una** organización para hacer un fork propio** del proyecto Decide-Ío de tal modo que todos los miembros del equipo de Decide-Ío-Visualización puedan comenzar a crear sus ramas de desarrollo y comenzar a trabajar.
+   Se crea una **organización para hacer un fork propio** del proyecto Decide-Ío de tal modo que todos los miembros del equipo de Decide-Ío-Visualización puedan comenzar a crear sus ramas de desarrollo y comenzar a trabajar.
 
 * **21/11/2018**
 
-   Trás un breve debate en el grupo de Telegram de Coordinadores, se decide crear un **documento **en la raíz del repositorio de cada subgrupo que ayude a la **gestión de incidencias**, tanto interna como externamente, de tal modo que cualquier miembro de Decide-Ío que quiera crear una incidencia sepa donde encontrar el procedimiento de creación de incidencias propio de cada subgrupo.
+   Trás un breve debate en el grupo de Telegram de Coordinadores, se decide crear un **documento** en la raíz del repositorio de cada subgrupo que ayude a la **gestión de incidencias**, tanto interna como externamente, de tal modo que cualquier miembro de Decide-Ío que quiera crear una incidencia sepa donde encontrar el procedimiento de creación de incidencias propio de cada subgrupo.
 
 * **21/11/2018**
 
-   Se crean **plantillas **para la gestión de incidencias y commits, así como documentos de gestión de código y de incidencias.
+   Se crean **plantillas** para la gestión de incidencias y commits, así como documentos de gestión de código y de incidencias.
 
 * **22/11/2018**
 
-   Cada miembro del equipo decide de qué **funcionalidad **va a ser **responsable**.
+   Cada miembro del equipo decide de qué **funcionalidad** va a ser **responsable**.
    * Pintado de gráficas y estudio de datos. Carlos Guerra
    * Definir una nueva interfaz usable, con componentes CSS. Javier Villalba
    * Implementar los diferentes tipos de votaciones. Jesús Pérez
@@ -68,7 +68,7 @@ En este documento se van a registrar todos aquellos acontecimientos importantes 
 
 * **26/11/2018**
 
-   Se decide crear la **nomenclatura **‘Fnn’, donde ‘nn’ es el número de la funcionalidad a desarrollar, para nombrar las distintas **ramas **que se van a crear para las funcionalidades. Ejemplo: F01.
+   Se decide crear la **nomenclatura** ‘Fnn’, donde ‘nn’ es el número de la funcionalidad a desarrollar, para nombrar las distintas **ramas** que se van a crear para las funcionalidades. Ejemplo: F01.
 
 * **27/11/2018**
 
@@ -76,15 +76,15 @@ En este documento se van a registrar todos aquellos acontecimientos importantes 
 
 * **05/12/2018**
 
-   Nos ponemos en contacto con la coordinadora de **Voting **para acordar una **integración **sobre la funcionalidad de añadir más **tipos de votaciones**.
+   Nos ponemos en contacto con la coordinadora de **Voting** para acordar una **integración** sobre la funcionalidad de añadir más **tipos de votaciones**.
 
 * **12/12/2018**
 
-   Nos volvemos a poner en contacto con la coordinadora de **Voting **para realizar otra **integración **sobre la función **tally **de su módulo.
+   Nos volvemos a poner en contacto con la coordinadora de **Voting** para realizar otra **integración** sobre la función **tally** de su módulo.
 
 * **15/12/2018**
 
-   Se nos crea una incidencia para la **integración **con el módulo de **almacenamiento**.
+   Se nos crea una incidencia para la **integración** con el módulo de **almacenamiento**.
 
 * **17/12/2018**
 
@@ -96,11 +96,11 @@ En este documento se van a registrar todos aquellos acontecimientos importantes 
 
 * **10/01/2019**
 
-  ** Se termina el desarrollo** de la petición realizada por el módulo de **almacenamiento **y nos quedamos a la espera de que nos faciliten la API para realizar las pruebas y finalizar la integración.
+  **Se termina el desarrollo** de la petición realizada por el módulo de **almacenamiento** y nos quedamos a la espera de que nos faciliten la API para realizar las pruebas y finalizar la integración.
 
 * **12/01/2019**
 
-   Debido a que el módulo de **almacenamiento **no nos ha facilitado aún la **API **y puesto que la entrega es en 24 horas, se decide crear un **código temporal** que simula los datos que se recibirían si se hubiese podido realizar la llamada.
+   Debido a que el módulo de **almacenamiento** no nos ha facilitado aún la **API** y puesto que la entrega es en 24 horas, se decide crear un **código temporal** que simula los datos que se recibirían si se hubiese podido realizar la llamada.
 
 * **12/01/2019**
 
