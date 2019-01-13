@@ -27,16 +27,14 @@ Nuestro equipo ha incrementado las funcionalidades de las que dispone el sistema
 * **Definir una nueva interfaz usable mediante CSS**. La tarea consiste en mejorar el aspecto visual de la interfaz mediante CSS, de tal modo que la información mostrada sea más entendible y amigable para el usuario. 
 * **Mostrar resultados en tiempo real**. Antes de esta mejora, si un usuario quería ver los resultados de una votación tenía que esperar a que ésta fuese cerrada y los votos procesados. Gracias a esta funcionalidad, cualquier usuario puede ver en cualquier momento los votos emitidos, incluso si la votación aún no ha finalizado.
 * **Pintado de gráficas y estudio de datos**. Para facilitar la accesibilidad a la información y mejorar el aspecto visual de la interfaz, se han incluido gráficas y estadísticas que resumen los resultados de la votación.
-* **Hacer la interfaz responsive**. Gracias a esta mejora, la interfaz de visualización es responsive, lo que permite mostrar la ventana en pantallas de cualquier tamaño y forma.
 * **Implementar los diferentes tipos de votación**. Antes de esta mejora, toda la plataforma estaba limitada a un único tipo de votación. Gracias a esta implementación, el módulo de visualización es capaz de mostrar los resultados de más de un tipo de votación.
 
 En el siguiente apartado se detallará como hemos hecho el reparto de estas tareas.
 
 # Planificación del proyecto
-Nuestro equipo, tal y como adelantamos en apartados anteriores, está formado por 5 miembros. Cada miembro se ha hecho responsable de una de las tareas citadas con anterioridad:
+Nuestro equipo, tal y como adelantamos en apartados anteriores, está formado por 4 miembros. Cada miembro se ha hecho responsable de una de las tareas citadas con anterioridad:
 * **Carlos Guerra Lora**  -  Pintado de gráficas y estudio de datos
 * **Jesús Pérez Carmona**  -  Implementar los diferentes tipos de votaciones
-* **Francisco Javier Toro Ferreira**  -  Hacer la interfaz responsive
 * **Ángel Fernández Sánchez**  -  Mostrar resultados en tiempo real
 * **Javier Villalba Ramírez**  -  Definir una nueva interfaz usable mediante CSS
 
@@ -44,8 +42,6 @@ Además de esta lista, hay miembros que han realizado otras tareas importantes p
 * **Carlos Guerra Lora**:
  > * Verificación de tareas de otros miembros del equipo
 * **Jesús Pérez Carmona**:
-> * Verificación de tareas de otros miembros del equipo
-* **Francisco Javier Toro Ferreira**:
 > * Verificación de tareas de otros miembros del equipo
 * **Ángel Fernández Sánchez**:
  > * Integración con sistema de almacenamiento para mostrar datos adicionales sobre votación
@@ -150,7 +146,7 @@ A continuación, vamos a poner 2 ejemplos de gestión de incidencias, una intern
 
    ![Etiquetas](https://i.imgur.com/YUTEwIp.png)
 
-   Como podemos ver, la prioridad de la issue es alta, pues es una de las cinco tareas fundamentales del proyecto. Además, vemos que es una issue de mejora, es decir, vamos a añadir una nueva funcionalidad al sistema. El rol encargado de realizar la tarea es el desarrollador y ya se encuentra en proceso de resolución.
+   Como podemos ver, la prioridad de la issue es alta, pues es una de las cuatro tareas fundamentales del proyecto. Además, vemos que es una issue de mejora, es decir, vamos a añadir una nueva funcionalidad al sistema. El rol encargado de realizar la tarea es el desarrollador y ya se encuentra en proceso de resolución.
 
    ![cambios de estado](https://i.imgur.com/ROTtlAi.png)
 
