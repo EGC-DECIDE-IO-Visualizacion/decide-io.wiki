@@ -104,8 +104,17 @@ En este documento se van a registrar todos aquellos acontecimientos importantes 
 
 * **12/01/2019**
 
-   Por unanimidad, se decide, a través de una encuesta de Drive, que todos vamos a tener la misma **ponderación**.
+   Trás hablarlo con Francisco Javier Toro y con el resto del equipo, se decide por uninimidad que todos los miembros del equipo tendrán la misma ponderación (5), excepto Francisco Javier Toro, que por problemas personales no ha podido participar en el proyecto, y le damos la ponderación de 1.
+
+
+# Ponderación
+
+* Carlos Guerra Lora  -  5
+* Jesús Pérez Carmona  -  5
+* Francisco Javier Toro Ferreira  -  1
+* Angel Fernandez Sanchez  -  5
+* Javier Villalba Ramírez  -  5
+
 
 ## Notas
-1. Todos los miembros del equipo hemos decidido recibir la misma ponderación frente a la evaluación del proyecto.
-2. Puesto que no ha hecho falta realizar ninguna reunión, no podemos proporcionar ningún acta.
+1. Puesto que no ha hecho falta realizar ninguna reunión, no podemos proporcionar ningún acta.
