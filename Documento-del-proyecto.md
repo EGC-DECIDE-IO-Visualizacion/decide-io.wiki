@@ -3,6 +3,8 @@ En este proyecto se han abordado tareas de mejoras visuales así como la ampliac
 
 En su conjunto, el módulo de visualización de Decide ha evolucionado a un módulo más amigable con el usuario, con más información que ofrecer y con una accesibilidad mejorada.
 
+Se puede ver un ejemplo de los incrementos realizados sobre el sistema en el siguiente [documento](https://github.com/EGC-DECIDE-IO-Visualizacion/decide-io/blob/master/doc/Mejoras%20en%20m%C3%B3dulo%20de%20visualizaci%C3%B3n.pdf).
+
 # Introducción y contexto
 El proyecto Decide busca establecer una plataforma de voto electrónico. Debido a su estructura de módulos, es posible centrar el desarrollo de funcionalidades en zonas específicas del proyecto. Los distintos módulos de Decide se comunican mediante APIs, por lo que cada módulo tiene una interfaz que le permite recibir peticiones del resto de módulos. Los módulos del proyecto son:
 * Autenticación
